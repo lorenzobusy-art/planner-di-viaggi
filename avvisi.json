@@ -1,0 +1,12 @@
+{
+  "updated": "2026-11-21",
+  "nota": "Avvisi live per i viaggi. avoid=true: il planner evita di mettere i luoghi entro r km quel giorno. Aggiornato con ricerche sul web.",
+  "items": [
+    {"from":"2026-11-10","to":"2026-11-10","lat":48.8500,"lon":2.3560,"r":3,"avoid":false,
+     "text":"Sciopero scuola e corteo di studenti a Parigi (zona Bastille / Panthéon / Place d'Italie): possibili disagi nel quartiere e sui mezzi.",
+     "src":"https://www.sortiraparis.com/en/news/in-paris/articles/357741-education-strike-and-student-demonstration-this-tuesday-november-10-the-details"},
+    {"from":"2026-11-11","to":"2026-11-11","lat":48.8738,"lon":2.2950,"r":1.6,"avoid":true,
+     "text":"Armistizio: cerimonia ufficiale all'Arco di Trionfo (alle 11:00, con il Presidente). Champs-Élysées e Place de l'Étoile chiusi al traffico, zona transennata e metro vicine all'Étoile chiuse.",
+     "src":"https://lautomobiliste.fr/10/11/2026/11-novembre-2026-paris-etoile-stationnement-circulation-interdits/"}
+  ]
+}
